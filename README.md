@@ -7,6 +7,7 @@ A lightweight JavaScript snippet that unblocks users from your Facebook block li
 *Example console output of one run by **Anas AounAlsoud**, Information Security Expert.*
 
 > ✅ **Tested** on a real Facebook account with **4,200 blocked users**.
+> The account was not banned during testing. If Facebook shows a temporary rate limit, the script detects it and stops automatically.
 > It's best to work in batches: after every 300 unblocks, refresh the page and repeat the steps.
 
 ## Features
